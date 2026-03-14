@@ -1,0 +1,99 @@
+[
+  {
+    "timestamp": "2026-03-14T18:06:44.714406",
+    "owner": "sarah",
+    "action": "UPLOAD",
+    "status": "success",
+    "session_id": "",
+    "doc_id": "4e779fa5",
+    "doc_ids": [],
+    "filename": "Command_Prompts.pdf",
+    "question": "",
+    "answer": "",
+    "question_type": ""
+  },
+  {
+    "timestamp": "2026-03-14T18:13:47.868282",
+    "owner": "sarah",
+    "action": "UPLOAD",
+    "status": "success",
+    "session_id": "",
+    "doc_id": "5e96d312",
+    "doc_ids": [],
+    "filename": "Command_Prompts.pdf",
+    "question": "",
+    "answer": "",
+    "question_type": ""
+  },
+  {
+    "timestamp": "2026-03-14T18:15:56.705763",
+    "owner": "sarah",
+    "action": "UPLOAD",
+    "status": "success",
+    "session_id": "",
+    "doc_id": "484bf982",
+    "doc_ids": [],
+    "filename": "Command_Prompts.pdf",
+    "question": "",
+    "answer": "",
+    "question_type": ""
+  },
+  {
+    "timestamp": "2026-03-14T18:33:11.111519",
+    "owner": "sarah",
+    "action": "ASK",
+    "status": "success",
+    "session_id": "83e49d5b",
+    "doc_id": "",
+    "doc_ids": [
+      "484bf982"
+    ],
+    "filename": "",
+    "question": "What is a command prompt?",
+    "answer": "# Command Prompt\n\nA **command prompt** is a text-based interface that allows users to interact with a computer's operating system by typing commands rather than using a graphical user interface (GUI) with icons and menus.\n\n## Key Characteristics\n\n- **Text-based**: You type commands using the keyboard instead of clicking with a mouse\n- **Direct communication**: Commands are sent directly to the operating system\n- **Powerful control**: Provides access to system functions that may not be available through graphical interfaces\n\n## Examples by Operating System\n\n| Operating System | Name |\n|------------------|------|\n| Windows | Command Prompt (cmd.exe) or PowerShell |\n| macOS | Terminal |\n| Linux | Terminal / Shell (Bash, Zsh, etc.) |\n\n## Common Uses\n\n1. **File management** \u2013 creating, moving, copying, or deleting files\n2. **System administration** \u2013 managing users, services, and processes\n3. **Running scripts** \u2013 automating repetitive tasks\n4. **Troubleshooting** \u2013 diagnosing network or system issues\n5. **Software development** \u2013 compiling code, using version control (like Git)\n\n## Simple Example\n\n```\nC:\\Users\\John> dir\n```\nThis Windows command lists all files and folders in the current directory.\n\n## Why Use It?\n\nWhile it may seem old-fashioned, the command prompt is often faster and more efficient for certain tasks, especially for system administrators, developers, and power users.",
+    "question_type": "# command prompt\n\na **command prompt** is a text-based interface that allows users to interact with a computer's operating system by typing commands.\n\n## key points\n\n- **what it does**: lets you execute tasks like navigating folders, running programs, managing files, and configuring system settings\u2014all through typed commands rather than clicking icons.\n\n- **common names**:\n  - **windows**: command prompt (cmd.exe) or powershell\n  - **mac/linux**: terminal (using shells like bash or zsh)\n\n## simple example\n\n```\nc:\\users\\john> cd documents\nc:\\users\\john\\documents> dir\n```\n\nthis navigates to the documents folder and lists its contents.\n\n## why use it?\n\n- faster for certain tasks\n- automate repetitive work with scripts\n- access features not available in graphical interfaces\n- essential for developers and system administrators\n\nwould you like examples of specific commands or tasks?"
+  },
+  {
+    "timestamp": "2026-03-14T18:38:51.580080",
+    "owner": "sarah",
+    "action": "ASK",
+    "status": "success",
+    "session_id": "0c8cf363",
+    "doc_id": "",
+    "doc_ids": [
+      "484bf982"
+    ],
+    "filename": "",
+    "question": "What is a command prompt?",
+    "answer": "Based on the provided context, here is the answer to your question:\n\n## What is a Command Prompt?\n\nA **command prompt** is a **text-based window** where users can type commands and receive text-based output. \n\n### Key Characteristics:\n- It predates graphical operating systems like Microsoft Windows and Apple Mac OS\n- Users interact with computers by typing commands rather than using graphical interfaces\n- There are **no mouse input options** or graphical elements such as buttons, labels, or other widgets that are common in graphical forms\n\n### Platform Equivalents:\n| Operating System | Name |\n|------------------|------|\n| Windows | Command Prompt |\n| Mac OS | Terminal (or Terminal Prompt) |\n\n---\n\n**Source Citation:** This information is drawn from the CompuScholar document \"Getting Started with Command Prompts\" (Copyright 2013\u20132017, updated December 2017).\n\n---\n\n*Note: This appears to be educational/technical documentation rather than financial policy or compliance material. If you have questions related to financial regulations or legal documents, please provide the relevant context or documents.*",
+    "question_type": "document"
+  },
+  {
+    "timestamp": "2026-03-14T18:39:48.514555",
+    "owner": "sarah",
+    "action": "ASK",
+    "status": "success",
+    "session_id": "paste_session_id_here",
+    "doc_id": "",
+    "doc_ids": [
+      "484bf982"
+    ],
+    "filename": "",
+    "question": "Can you give me an example?",
+    "answer": "Based on the context from the documents, I can give you an example of **navigating directories using a command prompt**.\n\n## Example: Changing Directories\n\nThe document describes how to navigate to a folder called \"HelloWorld\" within a user's Documents directory:\n\n### Windows Example:\nYou would use a combination of **absolute** and **relative** path steps:\n\n1. **Absolute step** - First, navigate to your Documents directory:\n   ```\n   cd C:\\Users\\YourUsername\\Documents\n   ```\n\n2. **Relative step** - Then navigate to the HelloWorld folder from there:\n   ```\n   cd HelloWorld\n   ```\n\n### Mac OS Example:\nMac OS has a special shortcut character (`~`) that represents your home directory:\n\n```\ncd ~/Documents/HelloWorld\n```\n\n---\n\n## Key Concepts from the Context:\n\n| Term | Meaning |\n|------|---------|\n| **Absolute path** | Full path from the root (e.g., `C:\\Users\\...` on Windows) |\n| **Relative path** | Path relative to your current location |\n| **`~`** (Mac only) | Shortcut for your user account's home directory |\n\n---\n\n**Note:** The context provided is from a computer science course document about command prompts, not financial policy or compliance documentation. If you have questions about financial regulations or legal documents, please upload the relevant materials or clarify your question.",
+    "question_type": "document"
+  },
+  {
+    "timestamp": "2026-03-14T18:41:29.270589",
+    "owner": "john",
+    "action": "ASK",
+    "status": "ACCESS_DENIED",
+    "session_id": "",
+    "doc_id": "484bf982",
+    "doc_ids": [],
+    "filename": "",
+    "question": "What is a command prompt?",
+    "answer": "",
+    "question_type": ""
+  }
+]
